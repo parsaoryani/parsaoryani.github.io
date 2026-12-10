@@ -126,7 +126,7 @@ export default async function HomePage() {
               <div>
                 <h2 className="mb-2 text-lg font-semibold leading-snug">Research visit at KU Leuven</h2>
                 <p className="text-sm leading-relaxed text-mist">
-                  I will spend three months with KU Leuven&apos;s COSIC research group for a research visit focused on the security of AI agents.
+                  From Apr 1 to Jun 30, 2027, I will spend three months with KU Leuven&apos;s COSIC research group for a research visit focused on the security of AI agents.
                 </p>
               </div>
             </article>
