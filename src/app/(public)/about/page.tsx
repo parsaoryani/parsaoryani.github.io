@@ -69,7 +69,7 @@ const aboutStorySections = [
     title: "Current Research",
     body: [
       "I am currently pursuing an M.Sc. in Computer Engineering, specializing in Secure Computing, at Sharif University of Technology.",
-      "My research focuses on the security of LLM-based agentic and multi-agent systems: information-flow control, authorization and least privilege, provenance, secure memory and tool interactions, and runtime enforcement.",
+      "My research focuses on the security of LLM agent systems: information-flow control, authorization and least privilege, provenance, secure memory and tool interactions, and runtime enforcement.",
       "My M.Sc. thesis addresses the lifecycle security of tool-using AI agents based on provenance, trust, and authority — building model-independent mechanisms for source, tool, and skill changes, for memory entry, transformation, and retrieval, and for authority delegation over impactful actions.",
     ],
   },

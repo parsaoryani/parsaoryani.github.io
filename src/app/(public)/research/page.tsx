@@ -39,7 +39,7 @@ export default async function ResearchPage() {
               <span className="text-gradient">Research</span>
             </h1>
             <p className="text-lg leading-relaxed text-mist">
-              I study the security of LLM-based agentic and multi-agent systems: how tool-using AI agents can be
+              I study the security of LLM agent systems: how tool-using AI agents can be
               built, updated, and operated securely. My work connects provenance, authorization, secure memory,
               information-flow control, and runtime enforcement.
             </p>

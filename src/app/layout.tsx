@@ -29,11 +29,11 @@ const ADMIN_PATH = process.env.ADMIN_PATH || "x7k2-console"
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Parsa Oryani | Security of LLM Agents & Multi-Agent Systems",
+    default: "Parsa Oryani | Security of LLM Agent Systems",
     template: "%s | Parsa Oryani",
   },
   description:
-    "M.Sc. student in Secure Computing at Sharif University of Technology, researching the security of LLM agents and multi-agent systems: information-flow control, authorization, provenance, and runtime enforcement. Background in cryptography, formal methods, distributed systems, and blockchain security.",
+    "M.Sc. student in Secure Computing at Sharif University of Technology, researching the security of LLM agent systems: information-flow control, authorization, provenance, and runtime enforcement. Background in cryptography, formal methods, distributed systems, and blockchain security.",
   openGraph: {
     type: "website",
     locale: "en_US",

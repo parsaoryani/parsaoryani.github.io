@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "settings": {
-    "home_title": "Security for\nLLM Agents & Multi-Agent Systems",
-    "home_description": "I study how LLM-based agents and multi-agent systems can be made secure, trustworthy, and accountable through information-flow control, authorization, provenance, and runtime enforcement, building on foundations in cryptography, formal methods, distributed systems, and blockchain security.",
+    "home_title": "Security for\nLLM Agent Systems",
+    "home_description": "I study how LLM agent systems can be made secure, trustworthy, and accountable through information-flow control, authorization, provenance, and runtime enforcement, building on foundations in cryptography, formal methods, distributed systems, and blockchain security.",
     "research_directions": [
       {
         "title": "Lifecycle Security of Tool-Using AI Agents",
@@ -354,7 +354,7 @@
       "endDate": null,
           "description": "National Master's Entrance Examination Rank: 56 · GPA: 18.28 / 20 (4 / 4)",
       "highlights": [
-        "Research focus on the security of LLM agents and multi-agent systems",
+        "Research focus on the security of LLM agent systems",
         "Graduate coursework in applied cryptography, deep learning, formal methods, and secure software systems"
       ],
       "gpa": "18.28/20",
@@ -1311,9 +1311,9 @@
       "topic": "Research Assistant — Agentic AI Security",
       "startDate": "2025-09-01T00:00:00.000Z",
       "endDate": null,
-      "description": "Investigating the security of LLM-based agentic and multi-agent systems: information-flow control, authorization, provenance, memory and state, tool/skill security, and runtime enforcement.",
+      "description": "Investigating the security of LLM agent systems: information-flow control, authorization, provenance, memory and state, tool/skill security, and runtime enforcement.",
       "outcomes": [
-        "Investigating security of LLM-based agentic and multi-agent systems, including information-flow control, authorization, provenance, memory/state, tool/skill security, and runtime enforcement",
+        "Investigating security of LLM agent systems, including information-flow control, authorization, provenance, memory/state, tool/skill security, and runtime enforcement",
         "Studying trust boundaries, least privilege, secure composition, update safety, and recovery from unsafe effects",
         "Applying systems security, program analysis, formal methods, and security invariants to agent architectures",
         "Conducting technical literature reviews on agent security, runtime enforcement, and malicious tool/skill detection",

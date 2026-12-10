@@ -1,7 +1,7 @@
 # Parsa Oryani
 
 **M.Sc. Computer Engineering – Secure Computing, Sharif University of Technology**
-**Research focus:** Security of LLM agents and multi-agent systems
+**Research focus:** Security of LLM agent systems
 **Location:** Tehran, Iran
 **Email:** parsa.oryani82@sharif.edu
 **Website:** https://parsaoryani.github.io/
@@ -12,7 +12,7 @@
 
 ## Research Profile
 
-M.Sc. student in Secure Computing at Sharif University of Technology. Current research focuses on the security of LLM agents and multi-agent systems, particularly information-flow control, authorization, provenance, secure memory/tool interactions, and runtime enforcement. Background in deep learning, cryptography, distributed systems, blockchain security, and formal security analysis.
+M.Sc. student in Secure Computing at Sharif University of Technology. Current research focuses on the security of LLM agent systems, particularly information-flow control, authorization, provenance, secure memory/tool interactions, and runtime enforcement. Background in deep learning, cryptography, distributed systems, blockchain security, and formal security analysis.
 
 ---
 
@@ -46,7 +46,7 @@ National University Entrance Examination Rank: **343** · GPA: **17.3 / 20** (**
 **Sharif University of Technology; Supervisor: Dr. Morteza Amini**
 **Sep 2025 - Present**
 
-- Investigating the security of LLM-based agentic and multi-agent systems, including information-flow control, authorization, provenance, memory/state, tool/skill security, and runtime enforcement.
+- Investigating the security of LLM agent systems, including information-flow control, authorization, provenance, memory/state, tool/skill security, and runtime enforcement.
 - Studying trust boundaries, least privilege, secure composition, update safety, and recovery from unsafe effects through systems security, program analysis, formal methods, and privacy.
 - Previous research covered blockchain security, cross-chain interoperability, Layer-2 systems, state verification, and protocol safety/liveness.
 

@@ -37,7 +37,7 @@ export function Footer({ showResearch }: { showResearch: boolean }) {
               Parsa Oryani
             </Link>
             <p className="mt-3 text-sm text-mist leading-relaxed max-w-xs">
-              M.Sc. student researching the security of LLM agents and multi-agent systems, with a background in blockchain security, cryptography, and distributed systems.
+              M.Sc. student researching the security of LLM agent systems, with a background in blockchain security, cryptography, and distributed systems.
             </p>
           </div>
           <div>
