@@ -34,7 +34,7 @@ const researchInterests = [
   },
   {
     label: "Related Areas",
-    description: "Applied cryptography, formal methods, distributed systems, and blockchain security",
+    description: "Applied cryptography, formal methods, and deep learning",
     icon: Network,
     color: "text-emerald",
   },
