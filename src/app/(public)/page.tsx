@@ -47,7 +47,7 @@ export default async function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-[64vh] flex items-center overflow-hidden pb-6 md:pb-4">
+      <section className="relative min-h-[46vh] md:min-h-[50vh] flex items-center overflow-hidden pb-4 md:pb-0">
         <div className="absolute inset-0 bg-grid opacity-20" />
         <div className="absolute inset-0 bg-glow" />
 
@@ -106,7 +106,7 @@ export default async function HomePage() {
       </section>
 
       {/* News */}
-      <Section className="relative pt-10 pb-14 md:pt-12 md:pb-20" id="news">
+      <Section className="relative py-10 md:py-12" id="news">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -115,6 +115,7 @@ export default async function HomePage() {
               accent="cyan"
               description="Recent academic updates"
               spacing="compact"
+              className="mb-6"
             />
           </ScrollReveal>
           <ScrollReveal direction="up" delay={80}>
@@ -135,7 +136,7 @@ export default async function HomePage() {
       </Section>
 
       {/* Research Interests */}
-      <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20" id="research-interests">
+      <Section className="relative py-10 md:py-12" id="research-interests">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -144,6 +145,7 @@ export default async function HomePage() {
               accent="cyan"
               description="What I work on, and how it's prioritized"
               spacing="compact"
+              className="mb-6"
             />
           </ScrollReveal>
           <div className="grid gap-6 sm:grid-cols-3">
@@ -164,7 +166,7 @@ export default async function HomePage() {
 
       {/* Current Research */}
       {researchDirections.length > 0 && (
-        <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20" id="current-research">
+        <Section className="relative py-10 md:py-12" id="current-research">
           <div className="absolute inset-0 bg-gradient-to-b from-void via-cyan/[0.01] to-void pointer-events-none" />
           <Container className="relative">
             <ScrollReveal>
@@ -174,6 +176,7 @@ export default async function HomePage() {
                 accent="cyan"
                 description="Selected research directions and ongoing projects"
                 spacing="compact"
+                className="mb-6"
               />
             </ScrollReveal>
             <div className="grid gap-6 md:grid-cols-2">
@@ -204,7 +207,7 @@ export default async function HomePage() {
       <AcademicCollaborators />
 
       {/* Technical Foundations */}
-      <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20">
+      <Section className="relative py-10 md:py-12">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -213,6 +216,7 @@ export default async function HomePage() {
               accent="cyan"
               description="Methods, systems, and tools that support my research and engineering work."
               spacing="compact"
+              className="mb-6"
             />
           </ScrollReveal>
 
@@ -221,7 +225,7 @@ export default async function HomePage() {
       </Section>
 
       {/* About Preview */}
-      <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20" id="about-preview">
+      <Section className="relative py-10 md:py-12" id="about-preview">
         <div className="absolute inset-0 bg-gradient-to-b from-void via-cyan/[0.01] to-void pointer-events-none" />
         <Container className="relative">
           <ScrollReveal>
@@ -250,7 +254,7 @@ export default async function HomePage() {
       </Section>
 
       {/* Contact CTA */}
-      <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20" id="contact-cta">
+      <Section className="relative py-10 md:py-12" id="contact-cta">
         <Container>
           <ScrollReveal>
             <div className="text-center py-8">
