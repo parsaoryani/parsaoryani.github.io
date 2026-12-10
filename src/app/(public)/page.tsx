@@ -10,7 +10,7 @@ import { AcademicCollaborators } from "@/components/content/academic-collaborato
 import { getSiteSettings } from "@/lib/public-data"
 import { canonicalPath } from "@/lib/site/metadata"
 import Link from "next/link"
-import { ArrowUpRight, FileText, Code2, Mail, ChevronRight, Target, Compass, Network, UserCheck } from "lucide-react"
+import { ArrowUpRight, CalendarDays, FileText, Code2, Mail, ChevronRight, Target, Compass, Network, UserCheck } from "lucide-react"
 import type { Metadata } from "next"
 
 export const revalidate = 3600
@@ -104,6 +104,35 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* News */}
+      <Section className="relative pt-10 pb-14 md:pt-12 md:pb-20" id="news">
+        <Container>
+          <ScrollReveal>
+            <SectionHeader
+              badge={<Badge variant="default">News</Badge>}
+              title="News"
+              accent="cyan"
+              description="Recent academic updates"
+              spacing="compact"
+            />
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={80}>
+            <article className="flex flex-col gap-4 rounded-2xl border border-slate-700/50 bg-gradient-to-br from-slate-900/80 to-slate-800/30 p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan/20 md:flex-row md:items-start md:gap-6">
+              <time dateTime="2026-12-03" className="flex shrink-0 items-center gap-2 font-mono text-xs text-cyan md:w-36">
+                <CalendarDays size={14} />
+                Dec 3, 2026
+              </time>
+              <div>
+                <h2 className="mb-2 text-lg font-semibold leading-snug">Research visit at KU Leuven</h2>
+                <p className="text-sm leading-relaxed text-mist">
+                  I will spend three months with KU Leuven&apos;s COSIC research group for a research visit focused on the security of AI agents.
+                </p>
+              </div>
+            </article>
+          </ScrollReveal>
+        </Container>
+      </Section>
 
       {/* Research Interests */}
       <Section className="relative pt-14 pb-14 md:pt-20 md:pb-20" id="research-interests">
