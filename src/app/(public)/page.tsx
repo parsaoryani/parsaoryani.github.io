@@ -10,7 +10,7 @@ import { AcademicCollaborators } from "@/components/content/academic-collaborato
 import { getSiteSettings } from "@/lib/public-data"
 import { canonicalPath } from "@/lib/site/metadata"
 import Link from "next/link"
-import { ArrowUpRight, CalendarDays, FileText, Code2, Mail, ChevronRight, Target, Compass, Network, UserCheck } from "lucide-react"
+import { ArrowUpRight, CalendarDays, Code2, Mail, ChevronRight, Target, Compass, Network, UserCheck } from "lucide-react"
 import type { Metadata } from "next"
 
 export const revalidate = 3600
@@ -47,21 +47,21 @@ export default async function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-[46vh] md:min-h-[50vh] flex items-center overflow-hidden pb-4 md:pb-0">
+      <section className="relative min-h-[38vh] md:min-h-[40vh] flex items-center overflow-hidden pb-4 md:pb-0">
         <div className="absolute inset-0 bg-grid opacity-20" />
         <div className="absolute inset-0 bg-glow" />
 
         <Container className="relative z-10 pt-16">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs md:text-sm text-mist mb-4">
+            <p className="font-mono text-xs md:text-sm text-mist mb-3">
               M.Sc. Computer Engineering · Secure Computing · Sharif University of Technology
             </p>
 
-            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-semibold leading-[1.05] tracking-tight mb-5">
+            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-semibold leading-[1.05] tracking-tight mb-4">
               <span className="text-gradient-accent">Parsa Oryani</span>
             </h1>
 
-            <p className="text-lg md:text-xl text-mist leading-snug mb-10 min-h-[2.6em]">
+            <p className="text-lg md:text-xl text-mist leading-snug mb-6 min-h-[2.6em]">
               <TypewriterText
                 speed={28}
                 startDelay={600}
@@ -71,16 +71,7 @@ export default async function HomePage() {
               />
             </p>
 
-            <div className="animate-in animate-in-delay-3 flex flex-wrap items-center gap-3">
-              <Link href="/cv">
-                <Button variant="default" size="lg" className="font-mono text-xs gap-2">
-                  <FileText size={14} />
-                  View CV
-                </Button>
-              </Link>
-            </div>
-
-            <div className="animate-in animate-in-delay-3 mt-5 flex flex-wrap items-center gap-5 text-xs font-mono text-ash">
+            <div className="animate-in animate-in-delay-3 flex flex-wrap items-center gap-5 text-xs font-mono text-ash">
               <Link href="mailto:parsa.oryani82@sharif.edu" className="flex items-center gap-1.5 hover:text-cyan transition-colors">
                 <Mail size={13} />
                 Email
@@ -95,10 +86,10 @@ export default async function HomePage() {
               </Link>
             </div>
 
-            <div className="animate-in animate-in-delay-4 mt-8 flex items-center gap-6 text-xs text-ash font-mono">
+            <div className="animate-in animate-in-delay-4 mt-5 flex items-center gap-6 text-xs text-ash font-mono">
               <span className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald animate-pulse" />
-                Open to research collaborations, internships, and future PhD opportunities
+                Seeking PhD opportunities for Fall 2027
               </span>
             </div>
           </div>
@@ -106,18 +97,8 @@ export default async function HomePage() {
       </section>
 
       {/* News */}
-      <Section className="relative py-10 md:py-12" id="news">
+      <Section className="relative py-6 md:py-8" id="news">
         <Container>
-          <ScrollReveal>
-            <SectionHeader
-              badge={<Badge variant="default">News</Badge>}
-              title="News"
-              accent="cyan"
-              description="Recent academic updates"
-              spacing="compact"
-              className="mb-6"
-            />
-          </ScrollReveal>
           <ScrollReveal direction="up" delay={80}>
             <article className="flex flex-col gap-4 rounded-2xl border border-slate-700/50 bg-gradient-to-br from-slate-900/80 to-slate-800/30 p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan/20 md:flex-row md:items-start md:gap-6">
               <time dateTime="2026-12-03" className="flex shrink-0 items-center gap-2 font-mono text-xs text-cyan md:w-36">
@@ -136,7 +117,7 @@ export default async function HomePage() {
       </Section>
 
       {/* Research Interests */}
-      <Section className="relative py-10 md:py-12" id="research-interests">
+      <Section className="relative py-8 md:py-10" id="research-interests">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -145,7 +126,7 @@ export default async function HomePage() {
               accent="cyan"
               description="What I work on, and how it's prioritized"
               spacing="compact"
-              className="mb-6"
+              className="mb-4"
             />
           </ScrollReveal>
           <div className="grid gap-6 sm:grid-cols-3">
@@ -166,7 +147,7 @@ export default async function HomePage() {
 
       {/* Current Research */}
       {researchDirections.length > 0 && (
-        <Section className="relative py-10 md:py-12" id="current-research">
+        <Section className="relative py-8 md:py-10" id="current-research">
           <div className="absolute inset-0 bg-gradient-to-b from-void via-cyan/[0.01] to-void pointer-events-none" />
           <Container className="relative">
             <ScrollReveal>
@@ -176,7 +157,7 @@ export default async function HomePage() {
                 accent="cyan"
                 description="Selected research directions and ongoing projects"
                 spacing="compact"
-                className="mb-6"
+                className="mb-4"
               />
             </ScrollReveal>
             <div className="grid gap-6 md:grid-cols-2">
@@ -207,7 +188,7 @@ export default async function HomePage() {
       <AcademicCollaborators />
 
       {/* Technical Foundations */}
-      <Section className="relative py-10 md:py-12">
+      <Section className="relative py-8 md:py-10">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -216,7 +197,7 @@ export default async function HomePage() {
               accent="cyan"
               description="Methods, systems, and tools that support my research and engineering work."
               spacing="compact"
-              className="mb-6"
+              className="mb-4"
             />
           </ScrollReveal>
 
@@ -225,7 +206,7 @@ export default async function HomePage() {
       </Section>
 
       {/* About Preview */}
-      <Section className="relative py-10 md:py-12" id="about-preview">
+      <Section className="relative py-8 md:py-10" id="about-preview">
         <div className="absolute inset-0 bg-gradient-to-b from-void via-cyan/[0.01] to-void pointer-events-none" />
         <Container className="relative">
           <ScrollReveal>
@@ -254,7 +235,7 @@ export default async function HomePage() {
       </Section>
 
       {/* Contact CTA */}
-      <Section className="relative py-10 md:py-12" id="contact-cta">
+      <Section className="relative py-8 md:py-10" id="contact-cta">
         <Container>
           <ScrollReveal>
             <div className="text-center py-8">

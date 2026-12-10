@@ -106,7 +106,7 @@ function ReferenceCard({ collaborator }: { collaborator: AcademicCollaborator })
 
 export function AcademicCollaborators() {
   return (
-    <Section id="academic-collaborations" className="relative py-10 md:py-12">
+    <Section id="academic-collaborations" className="relative py-8 md:py-10">
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-void via-indigo/[0.025] to-void" />
       <div className="relative mx-auto max-w-6xl px-6">
         <ScrollReveal>
@@ -115,7 +115,7 @@ export function AcademicCollaborators() {
             description="I have had the privilege of working closely with and learning from the following professors throughout my research and studies."
             accent="indigo"
             spacing="compact"
-            className="mb-6 max-w-3xl"
+            className="mb-4 max-w-3xl"
           />
         </ScrollReveal>
 
