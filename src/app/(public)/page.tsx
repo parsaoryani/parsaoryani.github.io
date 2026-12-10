@@ -3,6 +3,7 @@ import { Section } from "@/components/layout/container"
 import { Button } from "@/components/ui/button"
 import { SectionHeader } from "@/components/ui/section-header"
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
+import { TypewriterText } from "@/components/ui/typewriter"
 import { TechnicalFoundations } from "@/components/content/technical-foundations"
 import { AcademicCollaborators } from "@/components/content/academic-collaborators"
 import { getSiteSettings } from "@/lib/public-data"
@@ -44,25 +45,29 @@ export default async function HomePage() {
 
   return (
     <>
-      <div className="md:min-h-[calc(100svh-6rem)]">
       {/* Hero */}
-      <section className="relative overflow-hidden pb-4">
+      <section className="relative min-h-[60vh] md:min-h-[64vh] flex items-center overflow-hidden pb-6 md:pb-4">
         <div className="absolute inset-0 bg-grid opacity-20" />
         <div className="absolute inset-0 bg-glow" />
 
         <Container className="relative z-10 pt-16">
-          <div className="max-w-4xl">
+          <div className="max-w-2xl">
             <p className="font-mono text-xs md:text-sm text-mist mb-3">
               M.Sc. Computer Engineering · Secure Computing · Sharif University of Technology
             </p>
 
-            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-semibold leading-[1.05] tracking-tight mb-4">
+            <h1 className="font-serif text-6xl sm:text-7xl md:text-8xl font-semibold leading-[1.05] tracking-tight mb-5">
               <span className="text-gradient-accent">Parsa Oryani</span>
             </h1>
 
-            <p className="text-xl md:text-2xl text-mist leading-snug mb-5">
-              I study the security of LLM agents, focusing on information flow, authorization,
-              provenance, and runtime enforcement.
+            <p className="text-xl md:text-2xl text-mist leading-snug mb-6 min-h-[3.9em]">
+              <TypewriterText
+                speed={28}
+                startDelay={600}
+                segments={[
+                  { text: "I study the security of LLM agents — information-flow control, authorization, provenance, and runtime enforcement." },
+                ]}
+              />
             </p>
 
             <div className="animate-in animate-in-delay-3 flex flex-wrap items-center gap-5 text-xs font-mono text-ash">
@@ -91,7 +96,7 @@ export default async function HomePage() {
       </section>
 
       {/* News */}
-      <Section className="relative py-6 md:py-6" id="news">
+      <Section className="relative py-8 md:py-10" id="news">
         <Container>
           <SectionHeader title="News" accent="cyan" spacing="compact" className="mb-4" />
           <ScrollReveal direction="up" delay={80}>
@@ -108,7 +113,7 @@ export default async function HomePage() {
       </Section>
 
       {/* Research Interests */}
-      <Section className="relative py-6 md:py-6" id="research-interests">
+      <Section className="relative py-8 md:py-10" id="research-interests">
         <Container>
           <ScrollReveal>
             <SectionHeader
@@ -133,7 +138,6 @@ export default async function HomePage() {
           </div>
         </Container>
       </Section>
-      </div>
 
       {/* Current Research */}
       {researchDirections.length > 0 && (
@@ -145,7 +149,7 @@ export default async function HomePage() {
               accent="cyan"
               description="Selected research directions and ongoing projects"
               spacing="compact"
-              className="mb-10"
+              className="mb-4"
             />
             <div className="grid gap-6 md:grid-cols-2">
               {researchDirections.map((direction, i) => (
