@@ -106,10 +106,7 @@ export default async function HomePage() {
                 Dec 3, 2026
               </time>
               <div>
-                <h2 className="mb-2 text-lg font-semibold leading-snug">Research visit at KU Leuven</h2>
-                <p className="text-sm leading-relaxed text-mist">
-                  From Apr 1 to Jun 30, 2027, I will spend three months with KU Leuven&apos;s COSIC research group for a research visit focused on the security of AI agents.
-                </p>
+                <h2 className="text-base font-semibold leading-snug">Research visit at KU Leuven&apos;s COSIC · Apr–Jun 2027</h2>
               </div>
             </article>
           </ScrollReveal>
@@ -121,10 +118,8 @@ export default async function HomePage() {
         <Container>
           <ScrollReveal>
             <SectionHeader
-              badge={<Badge variant="default">Focus</Badge>}
               title="Research Interests"
               accent="cyan"
-              description="What I work on, and how it's prioritized"
               spacing="compact"
               className="mb-4"
             />
@@ -132,7 +127,7 @@ export default async function HomePage() {
           <div className="grid gap-6 sm:grid-cols-3">
             {researchInterests.map((item, i) => (
               <ScrollReveal key={item.label} direction="up" delay={i * 80}>
-                <div className="h-full flex items-start gap-3 p-5 rounded-xl border border-slate-700/50 bg-gradient-to-br from-slate-900/80 to-slate-800/30 backdrop-blur-sm hover:border-cyan/20 transition-all duration-300">
+                <div className="h-full flex items-start gap-3 p-4 rounded-xl border border-slate-700/50 bg-gradient-to-br from-slate-900/80 to-slate-800/30 backdrop-blur-sm hover:border-cyan/20 transition-all duration-300">
                   <item.icon size={18} className={`${item.color} shrink-0 mt-0.5`} />
                   <div>
                     <p className={`text-xs font-mono uppercase tracking-wider mb-1 ${item.color}`}>{item.label}</p>
