@@ -8,13 +8,13 @@ const visibleNames = [
   "Prof. Mehdi Ghatee",
   "Dr. Mohammad Mahdi Bejani",
   "Dr. Mahdieh Soleymani Baghshah",
-  "Dr. Nasour Bagheri",
+  "Dr. Mohammad Ali",
   "Dr. Amir Mahdi Sadeghzadeh",
 ]
 
 // Kept in the content collection but hidden from the public References section
 // for now. Remove `hidden: true` from their entries to re-publish them.
-const hiddenNames = ["Dr. Mohammad Ali"]
+const hiddenNames = ["Dr. Nasour Bagheri"]
 
 const visibleCollaborators = academicCollaborators.filter(
   (collaborator) => !collaborator.hidden
